@@ -1,19 +1,13 @@
-# Where does engineering education happen?
-
-Interactive map of engineering education settings. Click a box to zoom into its nested circle of research domains.
+# Map of the State of Engineering Education Research
+I designed a map of engineering education at Purdue University for my ENE 50101 class, and this website displays it! The map is not exhaustive because it was built as a starting point to map out the field and understand how all its different parts connect. The map highlights the professors who visited our class to share their research, and showcases the diverse people and ideas that contribute to engineering education research at Purdue. It also plots where my research lies at the moment. 
 
 ## Run locally
     npm install
     npm run dev
 
-## Build for hosting
-    npm run build
-
-This creates a `dist/` folder. Upload `dist/` to Netlify Drop, or deploy the repo on Vercel or Netlify (build command `npm run build`, output directory `dist`).
-
 ## Files
-- `src/data.js`: the domains (A–G), the clickable boxes, and the arrows. Edit content here.
+- `src/data.js`: the domains, the clickable boxes, and the arrows. edit content here.
 - `src/Diagram.jsx`: the main map.
 - `src/Nested.jsx`: the nested circle view.
 - `src/App.jsx`: switches between the two with a zoom animation.
-- `src/styles.css`: all styling.
+- `src/styles.css`: all the fun styling (my fave part!) 
