@@ -1,0 +1,16 @@
+export const FACULTY = [
+  { name: "Dr. Tamara Moore", node: "k12", ring: "A" },
+  { name: "Dr. Brent Jesiek", node: "ug", ring: "E" },
+  { name: "Dr. Kirsten Davis", node: "ug", ring: "C" },
+  { name: "Dr. Morgan Hynes", node: "k12", ring: "C" },
+  { name: "Dr. Jennifer DeBoer", node: "other", ring: "E" },
+  { name: "Dr. Jason Morphew", node: "ug", ring: "A" },
+  { name: "Dr. Justin Hess", node: "ug", ring: "C" },
+  { name: "Dr. Alejandra Magana", node: "ug", ring: "B" },
+  { name: "Dr. Joyce Main", node: "ug", ring: "E" },
+  { name: "Dr. Kerrie Douglas", node: "ug", ring: "D" },
+  { name: "Dr. Khairiyah Yusof", node: "ug", ring: "B" },
+  { name: "Dr. Bill Oaks", node: "ug", ring: "G" },
+  { name: "Dr. Matthew Ohland", node: "ug", ring: "E" },
+  { name: "Dr. Sean Brophy", node: "ug", ring: "B" },
+];
