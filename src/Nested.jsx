@@ -78,7 +78,7 @@ export default function Nested({ id, initialRing = "A", className = "", origin, 
             <>
               <hr className="panel-divider" />
               <h3>My Research Interest</h3>
-              <ul><li>My current interests in the middle of 'Teaching and Pedagogy' and 'Currciulum and Content', specifically regarding the use of AI in the teaching process, and student experiences in the "middle years" of undergraduate engineering.</li></ul>
+              <ul><li>My current interests are in the middle of 'Teaching and Pedagogy' and 'Currciulum and Content', specifically regarding the use of AI in the teaching process, and student experiences in the "middle years" of undergraduate engineering.</li></ul>
             </>
           )}
           <p className="note attribution">The domains on the left influence and interact with one another through a nested, interconnected structure. The nested structure is 
