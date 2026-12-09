@@ -1,6 +1,6 @@
-# Where does engineering education happen?
+# State of Engineering Education Map
 
-Interactive map of engineering education settings. Click a box to zoom into its nested circle of research domains.
+this is an interactive website i designed to display research areas in engineering education research. it is not exhaustive, but it is a starting point. website available here: https://musabbihaz.github.io/eng-ed-map/
 
 ## Run locally
     npm install
@@ -9,11 +9,3 @@ Interactive map of engineering education settings. Click a box to zoom into its 
 ## Build for hosting
     npm run build
 
-This creates a `dist/` folder. Upload `dist/` to Netlify Drop, or deploy the repo on Vercel or Netlify (build command `npm run build`, output directory `dist`).
-
-## Files
-- `src/data.js`: the domains (A–G), the clickable boxes, and the arrows. Edit content here.
-- `src/Diagram.jsx`: the main map.
-- `src/Nested.jsx`: the nested circle view.
-- `src/App.jsx`: switches between the two with a zoom animation.
-- `src/styles.css`: all styling.
