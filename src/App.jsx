@@ -30,7 +30,7 @@ export default function App() {
           <div className="home-layout">
             <div className={`faculty-column${view.phase === "out" ? " fade-out" : view.phase === "back" ? " fade-in" : ""}`}>
               <aside className="faculty-panel" aria-label="Engineering education faculty">
-                <h2>Select ENE Faculty at Purdue</h2>
+                <h2>ENE Faculty at Purdue</h2>
                 <ul className="faculty-list">
                   {FACULTY.map((person) => (
                     <li key={person.name}>
